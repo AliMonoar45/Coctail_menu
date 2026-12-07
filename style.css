@@ -1,0 +1,13 @@
+body {
+  background-color: #f8f9fa;
+}
+.drink-img {
+  height: 190px;
+  object-fit: cover;
+}
+.cart-img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 50%;
+}
